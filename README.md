@@ -11,4 +11,6 @@ Diferencias con la app real:
 - Los enlaces a formularios (pedir cuenta, contraseña olvidada, avisar de un fallo, enviar captura) llevan a páginas de ejemplo en `formularios/`.
 - Apuntarse a las clases está activado (en la app real está oculto de momento).
 
-Generada con `VITE_FEATURE_PARTICIPATION=true npm run build:demo` desde la rama `release/v1` del repo de la web, con los enlaces de formularios cambiados solo para la demo.
+Novedades de la v1.1 (en desarrollo): optativas y currículum marcial, peticiones de optativas y clases sin instructor en Gestión, quién ve cada curso, tema oscuro (Ajustes) y la app en català (Ajustes o abajo del login).
+
+Generada con `VITE_FEATURE_PARTICIPATION=true npm run build:demo` desde la rama `release/v1.1` del repo de la web (datos regrabados de la base de demostración), con los enlaces de formularios cambiados solo para la demo.
